@@ -1,0 +1,105 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\homeworke\\YouthOrganisation\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|d:\\homeworke\\youthorganisation\\youthorganisation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|solutionrelative:youthorganisation\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|d:\\homeworke\\youthorganisation\\youthorganisation\\youth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|solutionrelative:youthorganisation\\youth.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|d:\\homeworke\\youthorganisation\\youthorganisation\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|solutionrelative:youthorganisation\\worker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|d:\\homeworke\\youthorganisation\\youthorganisation\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|solutionrelative:youthorganisation\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|d:\\homeworke\\youthorganisation\\youthorganisation\\pupil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{521DDAC9-DC8E-40CB-A2C6-0BA5B663EB82}|YouthOrganisation\\YouthOrganisation.csproj|solutionrelative:youthorganisation\\pupil.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Worker.cs",
+              "DocumentMoniker": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Worker.cs",
+              "RelativeDocumentMoniker": "YouthOrganisation\\Worker.cs",
+              "ToolTip": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Worker.cs",
+              "RelativeToolTip": "YouthOrganisation\\Worker.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAiwDMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T19:18:43.14Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Student.cs",
+              "DocumentMoniker": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Student.cs",
+              "RelativeDocumentMoniker": "YouthOrganisation\\Student.cs",
+              "ToolTip": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Student.cs",
+              "RelativeToolTip": "YouthOrganisation\\Student.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAD4vzMAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T19:09:41.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Pupil.cs",
+              "DocumentMoniker": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Pupil.cs",
+              "RelativeDocumentMoniker": "YouthOrganisation\\Pupil.cs",
+              "ToolTip": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Pupil.cs",
+              "RelativeToolTip": "YouthOrganisation\\Pupil.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAawBUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T19:04:22.894Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Youth.cs",
+              "DocumentMoniker": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Youth.cs",
+              "RelativeDocumentMoniker": "YouthOrganisation\\Youth.cs",
+              "ToolTip": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Youth.cs",
+              "RelativeToolTip": "YouthOrganisation\\Youth.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwCYAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:55:38.639Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Program.cs",
+              "RelativeDocumentMoniker": "YouthOrganisation\\Program.cs",
+              "ToolTip": "D:\\homeworke\\YouthOrganisation\\YouthOrganisation\\Program.cs*",
+              "RelativeToolTip": "YouthOrganisation\\Program.cs*",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAAFcAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-22T18:43:01.005Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

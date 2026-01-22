@@ -1,0 +1,14 @@
+D:\homeworke\YouthOrganisation\YouthOrganisation\bin\Debug\net8.0\YouthOrganisation.exe
+D:\homeworke\YouthOrganisation\YouthOrganisation\bin\Debug\net8.0\YouthOrganisation.deps.json
+D:\homeworke\YouthOrganisation\YouthOrganisation\bin\Debug\net8.0\YouthOrganisation.runtimeconfig.json
+D:\homeworke\YouthOrganisation\YouthOrganisation\bin\Debug\net8.0\YouthOrganisation.dll
+D:\homeworke\YouthOrganisation\YouthOrganisation\bin\Debug\net8.0\YouthOrganisation.pdb
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\YouthOrganisation.GeneratedMSBuildEditorConfig.editorconfig
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\YouthOrganisation.AssemblyInfoInputs.cache
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\YouthOrganisation.AssemblyInfo.cs
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\YouthOrganisation.csproj.CoreCompileInputs.cache
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\YouthOrganisation.dll
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\refint\YouthOrganisation.dll
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\YouthOrganisation.pdb
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\YouthOrganisation.genruntimeconfig.cache
+D:\homeworke\YouthOrganisation\YouthOrganisation\obj\Debug\net8.0\ref\YouthOrganisation.dll
